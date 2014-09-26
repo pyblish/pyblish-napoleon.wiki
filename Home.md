@@ -1,4 +1,6 @@
-Napoleon Asset Framework for Pyblish.
+![](http://i.telegraph.co.uk/multimedia/archive/01398/NapoleonBonaparte_1398871c.jpg)
+
+### Napoleon Asset Framework for Pyblish.
 
 ### Indentifiers
 
