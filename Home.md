@@ -6,14 +6,14 @@ An identifier is a unique property of an item without your working scene that di
 
 Available IDs in Napoleon:
 
-- pyblish.napoleon.instance
-- pyblish.napoleon.group
+- `pyblish.napoleon.instance`
+- `pyblish.napoleon.group`
 
-### pyblish.naponeon.instance
+### `pyblish.naponeon.instance`
 
 This ID indicates that this node is an instance and should get picked up during selection of Napoleon instances.
 
-### pyblish.napoleon.group
+### `pyblish.napoleon.group`
 
 Nodes with this attribute are treated as containers of additional instances, instances which aren't necessarily published upon publishing the group itself.
 
@@ -25,20 +25,19 @@ Families associate instances with plug-ins.
 
 Available families in Napoleon:
 
-- napoleon.model
-- napoleon.rig.animation
-- napoleon.animation.curves
-- napoleon.animation.pointcache
+- `napoleon.model`
+- `napoleon.rig`
+- `napoleon.animation`
 
-#### napoleon.model
+#### `napoleon.model`
 
 A model represents a geometric surface, typically a character or prop.
 
 Models have the following sub-families:
 
-- napoleon.model.character
-- napoleon.model.prop
-- napoleon.model.vehicle
+- `napoleon.model.character`
+- `napoleon.model.prop`
+- `napoleon.model.vehicle`
 
 Each model are exported as Maya Binary and Obj, but also supports export via Maya Ascii and Alembic file formats. To toggle any of them on or off, add any of the following attributes to your instance:
 
@@ -49,21 +48,21 @@ extractObj: true (default)
 extractAlembic: false
 ```
 
-#### napoleon.rig
+#### `napoleon.rig`
 
 A rig represents an encapsulation of content with an associated interface for use by other artists. `napoleon.rig` has the following sub-families:
 
-- napoleon.rig.animation
-- napoleon.rig.cloth
-- napoleon.rig.light
-- napoleon.rig.camera
+- `napoleon.rig.animation`
+- `napoleon.rig.cloth`
+- `napoleon.rig.light`
+- `napoleon.rig.camera`
 
-#### napoleon.animation
+#### `napoleon.animation`
 
 Animation represents the output of artists working on shots and has the following sub-families:
 
-- napoleon.animation.curves
-- napoleon.animation.pointcache
+- `napoleon.animation.curves`
+- `napoleon.animation.pointcache`
 
 `curves` are exported as ATOM whereas `pointcache` is in Alembic.
 
