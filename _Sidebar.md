@@ -8,4 +8,5 @@ Asset Framework for Pyblish
 - [[Identifiers|identifiers]]
 - [[Families|families]]
 - [[Features|features]]
+- [[Example|example]]
 - [[Glossary|glossary]]
