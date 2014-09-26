@@ -6,7 +6,7 @@ An asset framework for Pyblish.
 
 Napoleon is a proof-of-concept of Pyblish's Workflow Extensions with the intent on inspiring you to codify your workflow. Currently, Napoleon:
 
-1. Provides a pipeline from modeling to final animation, including rigging.
+> 1. Provides a pipeline from modeling to final animation, including rigging.
 1. Provides a number of families that work together to shape assets and organise files.
 1. Extends the native Plugin classes with methods relevant to the Napoleon workflow
 1. Illustrates how publishing options can be overridden/defined on a per-instance basis
