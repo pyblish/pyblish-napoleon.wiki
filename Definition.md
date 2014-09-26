@@ -4,7 +4,7 @@ This chapter describes how Napoleon works and how to work with it in your pipeli
 
 Napoleon makes the following assumptions about your content.
 
-> An [[Entity|dictionary#entity]] represents both an Asset or a Shot
+> An [[Entity|glossary#entity]] represents both an Asset or a Shot
 
 1. Work in progress files are stored within each entity directory
 2. Published files are stored within each entity directory
@@ -22,7 +22,7 @@ $ /projects/spiderman/MyAsset/published/v001/MyAsset.abc
 
 #### Schemaless content
 
-Napoleon uses cQuery to identify entities on disk. By tagging directories with either `Shot` or `Asset`, Napoleon can distinguish a plain directory from that of an [[entity|dictionary#entity]], and in doing so provide critical information to plug-ins that integrate instances into the content hierarchy.
+Napoleon uses cQuery to identify entities on disk. By tagging directories with either `Shot` or `Asset`, Napoleon can distinguish a plain directory from that of an [[entity|glossary#entity]], and in doing so provide critical information to plug-ins that integrate instances into the content hierarchy.
 
 For example.
 
