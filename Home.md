@@ -6,7 +6,7 @@ An asset framework, for Pyblish.
 
 Napoleon defines a number of families that work together to shape assets and organise files. Napoleon defines two distinct types of content on disk; `Asset` and `Shot`.
 
-### Content Definitions
+#### Content Definitions
 
 ```json
 {
@@ -17,7 +17,7 @@ Napoleon defines a number of families that work together to shape assets and org
 
 Content is identified on disk using [cQuery][], a decentralised, schema-less tagging utility for content. Directories are tagged as being either an `Asset` or a `Shot`. The directory is then recognised by Napoleon and host published instances.
 
-### Instance Definitions
+#### Instance Definitions
 
 ```json
 {
