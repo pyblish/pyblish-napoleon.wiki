@@ -1,0 +1,7 @@
+### Entity
+
+Content on disk that is identified as being either an Asset or Shot.
+
+### Asset
+
+### Shot
