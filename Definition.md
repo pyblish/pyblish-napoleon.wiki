@@ -6,21 +6,25 @@ Napoleon makes the following assumptions about your content.
 
 > An [[Entity|glossary#entity]] represents both an Asset or a Shot
 
-1. Work in progress files are stored within each entity directory
+1. Development files are stored within each entity directory
 2. Published files are stored within each entity directory
-3. Entities are tagged with cQuery
+3. Entities are tagged with cQuery.
 4. Work in progress and published files have independent versions
 
 #### Encapsulation of content
 
-An example of point 1 and 2 may look like this:
+- [ ] [[/images/octicon-file-directory.png]] `Project`
+    - [ ] [[/images/octicon-file-directory.png]] `Asset`
+        - [ ] [[/images/octicon-file-directory.png]] `Development files`
+        - [ ] [[/images/octicon-file-directory.png]] `Published files`
 
-```bash
-$ /projects/spiderman/MyAsset/wip/asset_wip_v001.mb
-$ /projects/spiderman/MyAsset/published/v001/MyAsset.abc
-```
+Napoleon assumes your content is encapsulated and doesn't branch off into duplicate or mirrored hierarchies.
 
 #### Schemaless content
+
+- [ ] [[/images/octicon-file-directory.png]] `Asset`
+    - [ ] [[/images/octicon-file-directory.png]] `.meta`
+        - [ ] [[/images/octicon-file.png]] `Asset`
 
 Napoleon uses cQuery to identify entities on disk. By tagging directories with either `Shot` or `Asset`, Napoleon can distinguish a plain directory from that of an [[entity|glossary#entity]], and in doing so provide critical information to plug-ins that integrate instances into the content hierarchy.
 
