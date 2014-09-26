@@ -19,5 +19,6 @@ type: objectSet
 id: pyblish.napoleon.instance
 ```
 
+[cQuery]: https://github.com/abstractfactory/cquery
 [event]: https://github.com/pyblish/pyblish-event
 [vyrsion]: https://github.com/vyrsion
