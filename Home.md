@@ -4,7 +4,7 @@
 
 An asset framework for Pyblish.
 
-Napoleon is a proof-of-concept of Pyblish's Workflow Extensions with the intent on inspiring you to codify your workflow. 
+Napoleon is a proof-of-concept of Pyblish's [[Workflow Extensions|workflow-extension]] with the intent of inspiring you to codify your workflow. 
 
 Currently, Napoleon:
 
