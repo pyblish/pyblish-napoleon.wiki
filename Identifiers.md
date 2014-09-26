@@ -3,7 +3,6 @@ An identifier is a unique property of an item within your working scene that dis
 Available IDs in Napoleon:
 
 - `pyblish.napoleon.instance`
-- `pyblish.napoleon.group`
 
 #### `pyblish.napoleon.instance`
 
