@@ -1,6 +1,10 @@
 > Napoleon currently only supports Autodesk Maya version 2008 and upwards.
 
-To install Napoleon, expose the Python library to your Maya, such as via your PYTHONPATH. Next, add the following to your `userSetup.py`.
+```bash
+$ pip install pyblish-napoleon
+```
+
+To install Napoleon into Autodesk Maya, expose the Python library, such as via your `PYTHONPATH`. Next, add the following to your `userSetup.py`.
 
 ```python
 import napoleon
