@@ -9,7 +9,7 @@ Available IDs in Napoleon:
 - `pyblish.napoleon.instance`
 - `pyblish.napoleon.group`
 
-#### `pyblish.naponeon.instance`
+#### `pyblish.napoleon.instance`
 
 This ID indicates that this node is an instance and should get picked up during selection of Napoleon instances.
 
