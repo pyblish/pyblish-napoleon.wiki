@@ -1,4 +1,4 @@
-This chapter describes how Napoleon works and how to work with it in your pipeline.
+This chapter describes how Napoleon works and how to use it in your pipeline.
 
 ### Folder layout
 
