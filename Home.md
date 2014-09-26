@@ -4,7 +4,20 @@
 
 An asset framework, for Pyblish.
 
-Napoleon defines a number of IDs and families that work together to shape your assets and organise your files. By using Napoleon, you align your studio with other technology that supports Napoleon, such as the [Pyblish Event][event] frontend and [Vyrsion][vyrsion]
+Napoleon defines a number of families that work together to shape assets and organise files. Napoleon defines two distinct types of content on disk; `Asset` and `Shot`.
+
+### Content Definitions
+
+Content is identified on disk using [cQuery][], a decentralised, schema-less tagging utility for content. Directories are tagged as being either an `Asset` or a `Shot`. The directory is then recognised by Napoleon and host published instances.
+
+### Instance Definitions
+
+An instance is identifier by type and ID. In Maya, an Instance is of type "objectSet" and carries the ID `pyblish.napoleon.instance`. By tagging the `objectSet` with this ID, Napoleon will recognise it as a Napoleon-conformant instance to be further processed by Napoleon plug-ins.
+
+```yaml
+type: objectSet
+id: pyblish.napoleon.instance
+```
 
 [event]: https://github.com/pyblish/pyblish-event
 [vyrsion]: https://github.com/vyrsion
