@@ -1,6 +1,13 @@
 ![](http://i.telegraph.co.uk/multimedia/archive/01398/NapoleonBonaparte_1398871c.jpg)
 
-### Napoleon Asset Framework for Pyblish.
+### Napoleon
+
+An asset framework, for Pyblish.
+
+Napoleon defines a number of IDs and families that work together to shape your assets and organise your files. By using Napoleon, you align your studio with other technology that supports Napoleon, such as the [Pyblish Event][event] frontend and [Vyrsion][vyrsion]
+
+[event]: https://github.com/pyblish/pyblish-event
+[vyrsion]: https://github.com/vyrsion
 
 ### Indentifiers
 
