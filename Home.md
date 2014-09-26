@@ -2,7 +2,7 @@
 
 ## Napoleon
 
-An asset framework, for Pyblish.
+An asset framework for Pyblish.
 
 Napoleon defines a number of families that work together to shape assets and organise files.
 
