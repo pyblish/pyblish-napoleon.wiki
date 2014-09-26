@@ -11,7 +11,7 @@ Napoleon defines a number of IDs and families that work together to shape your a
 
 ### Indentifiers
 
-An identifier is a unique property of an item without your working scene that distinguishes the item from others so as to allow users to define which items are to be published.
+An identifier is a unique property of an item within your working scene that distinguishes the item from others so as to allow users to define which items are to be published.
 
 Available IDs in Napoleon:
 
