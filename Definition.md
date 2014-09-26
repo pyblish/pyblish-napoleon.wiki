@@ -9,6 +9,8 @@ This chapter describes how Napoleon works and how to work with it in your pipeli
 }
 ```
 
+Napoleon defines two distinct types of content on disk; `Asset` and `Shot`.
+
 Content is identified on disk using [cQuery][], a decentralised, schema-less tagging utility for content. Directories are tagged as being either an `Asset` or a `Shot`. The directory is then recognised by Napoleon and host published instances.
 
 #### Instance Definitions
